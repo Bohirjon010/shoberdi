@@ -106,7 +106,7 @@ body {
   color: none;
   width: 20px;
  }
- .header__card__content__commit__form__input:active{
+ .header__card__content__commit__form__input:focus{
   width: 100px;
  }
 }
