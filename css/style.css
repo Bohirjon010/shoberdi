@@ -1,0 +1,115 @@
+@import url("../css/global.css");
+
+body {
+  font-family: sans-serif;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+/* header START */
+.header__card {
+  position: sticky;
+}
+.header__card__content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  /* padding: 10px; */
+}
+.header__card__content__logo {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+
+  color: rgb(15, 92, 15);
+
+  width: 100px;
+}
+.header__card__content__logo:active {
+  opacity: 0.6;
+}
+
+.header__card__content__logo__img {
+  width: 100px;
+}
+.header__card__content__logo__title {
+  font-weight: 700;
+  font-size: 35px;
+  line-height: 100%;
+  letter-spacing: -1px;
+}
+.header__card__content__commit {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+}
+.header__card__content__list {
+  display: flex;
+  gap: 15px;
+}
+.header__card__content__list__item {
+  cursor: pointer;
+  transition: 0.1s;
+}
+.header__card__content__list__item:active {
+  opacity: 0.5;
+}
+.header__card__content__list__item:hover {
+  border-bottom: 3px solid #887f05;
+}
+.header__card__content__list__item:nth-child(1) {
+  border-bottom: 3px solid #887f05;
+  padding-bottom: 5px;
+}
+.header__card__content__commit__card {
+  position: relative;
+}
+.header__card__content__commit__card:active {
+  opacity: 0.6;
+}
+.header__card__content__commit__img {
+  width: 14px;
+
+  position: absolute;
+  top: 10px;
+  left: 8px;
+}
+.header__card__content__commit__form {
+}
+.header__card__content__commit__form__input {
+  width: 160px;
+
+  padding: 10px 0px 10px 30px;
+
+  border-radius: 25px;
+
+  border: none;
+
+  box-shadow: 0px 0px 4px #000;
+
+  transition: 0.5s;
+}
+@media (max-width: 724px){
+ .header__card__content__logo img{
+  width: 50px;
+ } 
+ .header__card__content__logo h1{
+  font-size: 20px;
+ }
+ .header__card__content__list__item{
+  font-size: 10px;
+  display: flex;
+  gap: 1px;
+ }
+ .header__card__content__commit__form__input{
+  color: none;
+  width: 20px;
+ }
+ .header__card__content__commit__form__input:active{
+  width: 100px;
+ }
+}
+  
+
+/* header END */
